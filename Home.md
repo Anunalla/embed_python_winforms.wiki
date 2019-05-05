@@ -20,3 +20,6 @@ Note: requires the `wheel` package.
 4. Install any other python libraries that you'd be using in the winforms appln.
 5. Add the path of `Python.Runtime.dll` to the winforms reference list: ( Project→Add preferences menu in VS)
 Note: the DLL file would be located in the "\...\Python 3.5\Lib\site-packages\" folder.
+
+
+Note: Do not use pythonnet from nuget package. It was excruciatingly hard to match the python and the winform architectures to match. Installing pythonnet using pip is a lot easier.
